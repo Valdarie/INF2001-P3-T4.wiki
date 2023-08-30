@@ -1,4 +1,4 @@
-**# Welcome to the INF2001-P3-T4 wiki page!**
+# Welcome to the INF2001-P3-T4 wiki page!
 
 Here, we are excited to share an in-depth overview of our project's goals, strategies, and ongoing progress as we tackle the complex challenge of employee workload management tailored for our Ferry Company client.
 
